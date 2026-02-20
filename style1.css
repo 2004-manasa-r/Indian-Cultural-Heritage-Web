@@ -1,0 +1,449 @@
+* {
+           margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color:rgb(241, 169, 25);
+        }
+
+        .top{
+            background-color: rgb(100, 38, 34);
+            height: 60px;
+            display: flex;
+            padding: 15px;
+            align-items: center;
+            color:rgb(241, 238, 233);
+            font-size: 20px;
+            justify-content: space-between;
+        
+        
+        }
+        .top1{
+            margin-right:30px;
+            font-size: 20px;
+            font-size: 30px;
+        }
+        .top li{
+            display:inline-block;
+            font-size:20px;
+            cursor:pointer;
+           
+        }
+        .top a{
+             text-decoration:none;
+             color:white; }
+        .main{
+            background-image: url("main.png");
+            background-size: cover;
+            height:900px;
+        }
+        .main1{
+            display:flex;
+            align-items: center;
+            justify-content: space-between;
+             padding:20px 60px;
+          }
+          .logo{
+            font-size: 2rem;
+            color:white;
+            font-weight: bold;
+
+          }
+        .main nav{
+            margin-right:40px;
+
+        }
+        .main li{
+            display:inline-block;
+            margin-left: 60px;
+            text-decoration:none;
+            padding:20px;
+            font-size:25px;
+            font-weight: bold;
+        }
+        .main a{
+            text-decoration:none;
+            color:rgb(133, 7, 7);
+        }
+        .main-content{
+            /* margin-left:150px; */
+            padding:40px;
+        }
+        .main-content p{
+            font-size:4rem;
+            color: maroon;
+            font-weight: bold;
+            font-style: italic;
+            margin-top:80px;
+            margin-left:180px;
+        }
+        .main-content h1{
+            color:blanchedalmond;
+             margin-left:80px;
+             margin-top:130px;
+            font-family:'Times New Roman', Times, serif;
+            font-weight: lighter;
+}
+        .main-content button{
+         width:300px;
+         height:70px;
+         border:3px solid white;
+         background: transparent;
+         margin-top:120px;
+         margin-left:200px;
+         font-size: 2rem;
+         padding: 10px;
+         color:white;
+         border-radius:50px;
+         border:3px solid rgb(248, 245, 245);
+         
+         }
+         .main-content button:hover{
+            color:rgb(72, 3, 72);
+            background-color: #e6dcdc;
+         }
+         #about{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content:space-between;
+    padding: 80px 100px;
+    background: linear-gradient(to right, #7c2d12, #b45309); 
+}
+
+.about-img img{
+    width: 600px;
+    max-width: 100%;
+    
+}
+
+.about-des{
+    max-width: 500px;
+}
+
+.about-des p:first-child{
+    color: #f5c46a;
+    font-weight:bold;
+    font-size:3rem;
+    letter-spacing: 1px;
+    margin-bottom: 50px;
+    font-style: italic;
+}
+
+.about-des h1{
+    font-size: 40px;
+    color:rgb(245, 245, 244);
+    margin-bottom:60px;
+}
+
+.about-des p{
+    margin-bottom:20px;
+    line-height: 1.6;
+    color:rgb(249, 208, 6);
+    font-size:25px;
+}
+
+.about-des button{
+     width:270px;
+         height:60px;
+         border:3px solid white;
+         background: transparent;
+         font-size: 20px;
+         padding: 10px;
+         color:white;
+         margin:40px;
+         margin-left:120px;
+         font-size:25px;
+         border-radius: 30px;
+   }
+   .photos{
+    margin:80px;
+    display:flex;
+    justify-content: space-between;
+
+   }
+   .photo1{
+    margin:80px;
+   }
+   .photos1 img{
+    border-radius:50%;
+   }
+   #mon{
+    background: linear-gradient(to right, #7c2d12, #b45309);
+    
+   }
+   .monuments{
+    text-align: center;
+    margin:80px;
+   
+   }
+   .monuments h1{
+     color:rgb(242, 242, 7);
+     font-style:italic;
+     letter-spacing: 2px;
+     margin-top:50px;
+     padding:40px;
+     
+   }
+   .monuments p{
+    color:white;
+    font-size: 3rem;
+    
+   }
+   .monuments-butt{
+            margin-top: 30px;
+        }
+        .monuments-butt span{
+            margin-left: 30px;
+            padding: 10px;
+            border:2px solid rgb(245, 243, 243);
+            color:#e6dcdc;
+            background: transparent;
+            font-size: 25px;
+            cursor: pointer;
+
+        }
+    .monts{
+        display:flex;
+        margin:40px;
+    }
+    .monts-image img{
+        border-radius: 30px;
+    }
+    .monts-image h1{
+        color:rgb(48, 6, 48);
+        text-align: center;
+        padding:10px;
+
+    }
+    .monts-image p{
+        color:rgb(249, 249, 249);
+        text-align:center;
+        padding:10px;
+        font-size:20px;
+        
+    }
+    #temple{
+        background-image:url("temple.avif");
+        background-size: cover;
+        height:700px;
+        margin:30px;
+        margin-top:90px;
+        text-align: center;
+    }
+    .para{
+        font-size:3rem;
+        font-style: italic ;
+        letter-spacing: 3px;
+        color:rgba(152, 3, 3, 0.863);
+        padding:30px;
+        font-weight: bold;
+        
+    }
+    #temple h1{
+        color:white;
+
+        padding:40px;
+    }
+    #temple img{
+        border-radius: 90px;
+    }
+    .para1{
+        font-size:40px;
+        color:rgb(188, 243, 6);
+        
+        padding:30px;
+        
+    }
+    .temples-des{
+        display:flex;
+        gap:50px;
+        margin:50px;
+        background: linear-gradient(to right,rgba(142, 71, 83, 0.445),rgb(240, 140, 10));
+    
+    }
+    .temple-right{
+        background-image: url("https://t3.ftcdn.net/jpg/06/67/49/58/360_F_667495853_ioWBMm32u7UFvcYz0Sb3KrGj8YjnfrQA.jpg" );
+        background-size:cover;
+        width:700px;
+        border-radius: 60%;
+    }
+    .temple-right p{
+        font-style: italic;
+        letter-spacing: 2px;
+        color:rgb(243, 243, 213);
+        text-align: center;
+        align-items: center;
+        margin-top:210px;
+        font-size: 5rem;
+    }
+    .temple-left{
+        float:right;
+        width:500px;
+        color:rgb(48, 1, 48);
+        text-align: center;
+        font-size: 2rem;
+    }
+    #food{
+        padding:30px;
+        text-align: center;
+       
+    }
+    #food h1{
+        color:white;
+        letter-spacing: 2px;
+        font-style: italic;
+        padding:20px;
+        
+    }
+    #food p{
+        color:maroon;
+        font-size:30px;
+        padding:30px;
+        font-weight: bold;
+    }
+    .food-items{
+        display:flex;
+        margin:35px;
+    
+        justify-content:space-between
+    }
+    .footer{
+    background: linear-gradient(to right, #7c2d12, #b45309);
+   
+    padding:60px 10% 20px;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:40px;
+}
+
+.footer-col{
+    flex:2;
+    text-align: center;
+   
+}
+
+
+.footer-col h{
+    margin-bottom:20px;
+    font-size:20px;
+    color:antiquewhite;
+}
+
+.footer-col p{
+    line-height:1.6;
+    font-size: 23px;
+    color:white
+}
+
+.footer-col ul{
+    list-style:none;
+}
+
+.footer-col ul li{
+    margin-bottom:10px;
+    font-size:23px ;
+}
+
+.footer-col ul li a{
+    color:white;
+    text-decoration:none;
+   
+}
+
+
+.footer-bottom{
+    text-align:center;
+    margin-top:40px;
+    padding-top:20px;
+    font-size:25px;
+    color:white;
+}
+#festival{
+    background-image: url("festival.png");
+    background-size: cover;
+    text-align: center;
+}
+#festival table{
+    margin-left:50px;
+}
+.a{
+    color:#f3db04;
+    font-style: italic;
+    letter-spacing: 2px;
+    padding:30px;
+    font-size: 4rem;
+    
+}
+#festival h2{
+    color:white;
+    font-size: 3rem;
+    
+}
+#festival table{
+    margin:60px;
+    align-items: center;
+}
+#festival img{
+    border-radius:40px;
+    border:4px solid maroon;
+}
+#festival td{
+    font-size:3rem;
+    color:aliceblue;
+    margin-top:20px;
+}
+.festi-images{
+    display:flex;
+    justify-content: space-between;
+    margin-left:30px;
+    margin-right:30px;
+}
+.imgg h1{
+    color:white;
+    padding-bottom: 60px;
+
+}
+.fest-img{
+    display:flex;
+    justify-content: space-between;
+    margin:80px;
+
+}
+.fe-im p{
+    color:white;
+    font-size:3rem;
+    font-weight: bold;
+    margin:20px;
+}
+.items:hover img {
+    transform: scale(1.08);
+    cursor:pointer;   
+}
+.imgg:hover img {
+    transform: scale(1.08);  
+    cursor:pointer; 
+}
+.fe-im:hover img {
+    transform: scale(1.08);  
+    cursor:pointer; 
+}
+.monts-image:hover img {
+    transform: scale(1.08);  
+    cursor:pointer; 
+}
+.immm:hover img{
+     transform: scale(1.08);  
+    cursor:pointer; 
+
+}
+.temple-img:hover {
+    transform: scale(1.08);   
+}
+
+
